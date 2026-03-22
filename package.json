@@ -1,0 +1,30 @@
+{
+  "name": "jsaqa-homeworks_2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/cedric-ko/jsaqa-homeworks_2#readme",
+  "bugs": {
+    "url": "https://github.com/cedric-ko/jsaqa-homeworks_2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cedric-ko/jsaqa-homeworks_2.git"
+  },
+  "license": "ISC",
+  "author": "Alexey Utkin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\"",
+    "check-format": "prettier --check \"src/**/*.{js,jsx,ts,tsx,json,css,md}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1"
+  }
+}
